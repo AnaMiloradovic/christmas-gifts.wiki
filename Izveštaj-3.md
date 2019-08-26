@@ -1,8 +1,9 @@
 ## **Šta je urađeno:**
 
 
-* Ubačeno je svetlo koje je aktivno tj koje se pali kada se igra pokrene pritiskom tastera 'g'. 
+* Postavljeno je svetlo koje je aktivno tj koje se pali kada se igra pokrene pritiskom tastera 'g'. 
 * Na sceni se u vidu 3D objekata nalazi drveće koje pokriva deo pozadine, snegom pokriven pod kao i nebo na kojem se nalazi vec implementirani paketić spreman za akciju.
+* Osvetljenje, materijali
 
 
 ## **Plan za dalje:**
