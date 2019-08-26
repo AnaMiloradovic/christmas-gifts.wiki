@@ -7,6 +7,7 @@
 
 
 ## **Izgled ekrana:**
+
 ![](https://raw.githubusercontent.com/AnaMiloradovic/christmas-gifts/master/Screenshots/Foto5_Snesko.png)
 
 
