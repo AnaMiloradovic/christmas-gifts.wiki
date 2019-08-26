@@ -15,11 +15,15 @@
 * Dodat je reset igre, izmenjen način i stil ispisa za početak i kraj igre. Promemenja brzina kretanja, rotacije itd
 
 
-Izgled stare verzije:
+
+### **Izgled stare verzije:**
+
 
 ![](https://raw.githubusercontent.com/AnaMiloradovic/christmas-gifts/master/Screenshots/stara_verzija.png)
 
 
-Izgled finalne verzije: 
+
+### **Izgled finalne verzije: **
+
 
 ![Finalna verzija](https://github.com/AnaMiloradovic/christmas-gifts/blob/master/Screenshots/foto7_animacija2.png)
